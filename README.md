@@ -19,15 +19,11 @@
 </td>
 </tr>
 </table>
-<br>
 
-<div align="center" > 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&size=28&duration=5964&pause=972&color=52A7FF&center=true&vCenter=true&repeat=false&width=500&height=52&lines=Hello...." alt="Typing SVG" /></a>
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&duration=6800&pause=5000&color=52A7FF&vCenter=true&width=800&lines=I'm+Ram%2C+a+digital+wanderer+chasing+pixels+and+intelligence+%E2%98%86" alt="Typing SVG" /></a>
-
+<div align="center">
+<img height="600px" width="600px" src="https://i.postimg.cc/xCPmD7pY/garden-ram-visit-ezgif-com-crop.gif">
 </div>
-<br> <br>
+
 <table align="center" cellspacing="0" cellpadding="0">
 <tr>
   <td>
